@@ -2,7 +2,7 @@
 
 ### I code, usually in Python.
 
-- 🌱 I'm currently learning **Python, HTML / CSS / JS & Rust**
+- 🌱 I'm currently learning **Python, HTML / CSS / JS & C#**
 
 - 👯 I'm looking to collaborate on **python open source projects**
 
