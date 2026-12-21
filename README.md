@@ -6,7 +6,7 @@
 * 🌱 Currently learning C#, Dart, JavaScript, HTML and CSS.
 * 🔐 Interested in cybersecurity, network technologies and OSINT.
 * 🤝 Open to collaborating on interesting open-source projects.
-* 
+  
 
 
 <h3 align="left">Languages and Tools:</h3>
