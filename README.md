@@ -1,10 +1,13 @@
 # Hello 👋, I'm Vynzx
 
-### I code, usually in Python.
+### I’m a developer interested in Python, cybersecurity, networking and open-source intelligence.
 
-- 🌱 I'm currently learning **Python, HTML / CSS / JS & C#**
+* 🐍 Mainly working with Python.
+* 🌱 Currently learning C#, Dart, JavaScript, HTML and CSS.
+* 🔐 Interested in cybersecurity, network technologies and OSINT.
+* 🤝 Open to collaborating on interesting open-source projects.
+* 
 
-- 👯 I'm looking to collaborate on **python open source projects**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
