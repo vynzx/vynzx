@@ -3,7 +3,7 @@
 ### I’m a developer interested in Python, cybersecurity, networking and open-source intelligence.
 
 * 🐍 Mainly working with Python.
-* 🌱 Currently learning C#, Dart, JavaScript, HTML and CSS.
+* 🌱 Currently learning C#, Dart, JavaScript, Rust and CSS.
 * 🔐 Interested in cybersecurity, network technologies and OSINT.
 * 🤝 Open to collaborating on interesting open-source projects.
   
