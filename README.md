@@ -1,5 +1,5 @@
 # Hello 👋, I'm Vynzx
-
+<img src="banner.GIF"></img>
 ### I’m a developer interested in Python, cybersecurity, networking and open-source intelligence.
 
 * 🐍 Mainly working with Python.
